@@ -21,7 +21,7 @@
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;padding:0}
 img{max-width:100%}
-/* Layout: deep navy opener with a raised-dot field (Allyant > line > Envision > title > three tactile product cards > custom request), white mission band, soft capabilities band, navy footer. envision.org web tokens. */
+/* Layout: deep navy opener with a raised-dot field (Envision logo > title > three tactile product cards > custom request), white mission band, soft capabilities band, navy footer. envision.org web tokens. */
 :root{
   --navy:#002855; --blue:#003087; --green:#78BE21; --cyan:#41B6E6;
   --bg:#FFFFFF; --surface:#FFFFFF; --fg:#002855; --heading:#003087; --band:#F2F5FA;
@@ -63,9 +63,6 @@ a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
           mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.35) 45%,transparent 75%)}
 .opener .wrap{position:relative;padding-block:64px 88px}
 .lockup{display:flex;flex-direction:column;align-items:center;text-align:center}
-.allyant-logo{display:block;height:clamp(48px,6vw,64px);width:auto;max-width:100%}
-.connector{width:2px;height:64px;margin-block:22px;background:linear-gradient(180deg,rgba(255,255,255,.15),#78BE21);position:relative}
-.connector::after{content:"";position:absolute;left:50%;bottom:-5px;width:10px;height:10px;border-radius:50%;background:#78BE21;transform:translateX(-50%);box-shadow:0 0 0 6px rgba(120,190,33,.2)}
 .env-logo{display:block;height:54px;width:auto;max-width:100%}
 .opener h1{margin-top:30px;font-size:clamp(40px,6.4vw,76px);color:#FFFFFF}
 .opener h1 .g{background:linear-gradient(90deg,#78BE21,#41B6E6);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -214,8 +211,6 @@ footer .env-logo{height:36px}
   <section class="opener" aria-labelledby="page-title">
     <div class="wrap">
       <div class="lockup">
-        <a class="logo-link" href="https://www.allyant.com" target="_blank" rel="noopener"><img class="allyant-logo" src="/allyantbraille/images/allyant-logo.png" alt="Allyant"></a>
-        <span class="connector" aria-hidden="true"></span>
         <a class="logo-link" href="https://workwithenvision.com" target="_blank" rel="noopener"><img class="env-logo" src="/allyantbraille/images/envision-logo.png" alt="Envision"></a>
         <h1 id="page-title">Envision <span class="g">Print Services</span></h1>
         <p class="sub">Braille business cards, menus, and documents, embossed in house and made in America.</p>
